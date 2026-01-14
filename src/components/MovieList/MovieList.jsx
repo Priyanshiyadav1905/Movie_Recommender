@@ -4,6 +4,7 @@ import _ from "lodash";
 import "./MovieList.css";
 import MovieCard from "./MovieCard";
 import FilterGroup from "./FilterGroup";
+import { sortUserPlugins } from "vite";
 
 const MovieList = ({ type, title, emoji }) => {
   const [movies, setMovies] = useState([]);
@@ -100,3 +101,15 @@ const MovieList = ({ type, title, emoji }) => {
 };
 
 export default MovieList;
+
+
+
+
+
+
+
+
+
+
+
+
